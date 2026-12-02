@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jardim de Sabores | Alquimia Culinária</title>
+  <meta name="description" content="Ervas e especiarias para realçar seus pratos.">
+
+  <!-- Fontes: Italiana (títulos) e Outfit (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Josefin+Sans:ital,wght@1,300;1,400&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="cabecalho">
+    <a class="cabecalho__voltar" href="../index.html#produtos" aria-label="Voltar para a lista de produtos" title="Voltar para a lista de produtos">
+      <img src="../img/seta.svg" alt="">
+    </a>
+    <a class="logo" href="../index.html" aria-label="Alquimia Culinária, página inicial">
+      <img class="logo__img" src="../img/logo.svg" alt="Alquimia Culinária">
+    </a>
+
+    <form class="busca" role="search" action="#" method="get">
+      <label class="sr-only" for="busca">Buscar tempero</label>
+      <img class="busca__icone" src="../img/lupa.svg" alt="">
+      <input class="busca__campo" id="busca" name="busca" type="search" placeholder="procurar tempero...">
+    </form>
+
+    <a class="cabecalho__sacola" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido%20do%20tempero%20Jardim%20de%20Sabores." target="_blank" rel="noopener" aria-label="Fazer pedido pelo WhatsApp">
+      <img src="../img/sacola.svg" alt="">
+    </a>
+  </header>
+
+  <main class="pagina-produto">
+
+    <!-- Folhas decorativas do fundo -->
+    <div class="folhas" aria-hidden="true">
+      <img class="folha folha--a" src="../img/folha-a.webp" alt="">
+      <img class="folha folha--b" src="../img/folha-b.webp" alt="">
+      <img class="folha folha--c" src="../img/folha-c.webp" alt="">
+    </div>
+
+    <!-- ============ PRODUTO ============ -->
+    <section class="produto-detalhe">
+      <img class="produto-detalhe__foto" src="../img/jardim-de-sabores.webp" alt="Pote do tempero Jardim de Sabores">
+
+      <div class="produto-detalhe__card">
+        <h1 class="produto-detalhe__nome">Jardim de Sabores</h1>
+
+        <div class="produto-detalhe__texto">
+          <p class="produto-detalhe__destaque">Um jardim inteiro em uma pitada.</p>
+          <p>O Jardim de Sabores reúne ervas e especiarias para realçar seus pratos com aroma de ingrediente fresco e sabor equilibrado. Polvilhe antes ou depois de cozinhar e descubra como o simples se torna especial.</p>
+          <p class="produto-detalhe__combina"><strong>Combina com:</strong> Molhos, sopas, arroz, ovos e carnes.</p>
+        </div>
+
+        <div class="produto-detalhe__rodape">
+          <p class="produto-detalhe__preco">R$: 35,00</p>
+
+          <div class="produto-detalhe__compra">
+            <a class="selo-pedido" href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido%20do%20tempero%20Jardim%20de%20Sabores." target="_blank" rel="noopener">Fazer pedido</a>
+            <a class="produto-detalhe__nota" href="#avaliacoes">4,7 ★ 3 avaliações</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="linha-divisoria">
+
+    <!-- ============ AVALIAÇÕES ============ -->
+    <section class="avaliacoes" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
+      <h2 class="avaliacoes__titulo" id="avaliacoes-titulo">Avaliações</h2>
+      <p class="avaliacoes__resumo">4,7 <span class="estrelas-texto">★★★★★</span></p>
+
+      <!-- Lista de comentários. Para adicionar um novo, copie um bloco <article class="avaliacao"> -->
+      <div class="avaliacoes__lista" id="lista-avaliacoes">
+        <article class="avaliacao">
+          <div class="avaliacao__topo">
+            <span class="avaliacao__avatar" aria-hidden="true">C</span>
+            <div>
+              <p class="avaliacao__nome">Carolina</p>
+              <p class="avaliacao__nota" aria-label="Nota 5 de 5">5 ★★★★★</p>
+            </div>
+          </div>
+          <p class="avaliacao__texto">Coloquei no molho e na sopa e deu uma profundidade ótima. Só precisa de uma pitada.</p>
+        </article>
+        <article class="avaliacao">
+          <div class="avaliacao__topo">
+            <span class="avaliacao__avatar" aria-hidden="true">B</span>
+            <div>
+              <p class="avaliacao__nome">Bruno</p>
+              <p class="avaliacao__nota" aria-label="Nota 5 de 5">5 ★★★★★</p>
+            </div>
+          </div>
+          <p class="avaliacao__texto">Cheiro de horta fresca ao abrir o pote. Ficou ótimo nos ovos mexidos.</p>
+        </article>
+        <article class="avaliacao">
+          <div class="avaliacao__topo">
+            <span class="avaliacao__avatar" aria-hidden="true">S</span>
+            <div>
+              <p class="avaliacao__nome">Sandra</p>
+              <p class="avaliacao__nota" aria-label="Nota 4 de 5">4 ★★★★☆</p>
+            </div>
+          </div>
+          <p class="avaliacao__texto">Muito aromático e versátil, uso no arroz e nas carnes. Recomendo.</p>
+        </article>
+      </div>
+
+      <!-- Formulário para comentar (o envio fica por sua conta: JavaScript ou servidor) -->
+      <form class="comentar" id="form-avaliacao" action="#" method="get">
+        <h3 class="comentar__titulo">Deixe sua avaliação</h3>
+
+        <div class="comentar__linha">
+          <div class="campo">
+            <label for="av-nome">Seu nome</label>
+            <input id="av-nome" name="nome" type="text" maxlength="40" autocomplete="given-name" required>
+          </div>
+
+          <fieldset class="campo nota">
+            <legend>Sua nota</legend>
+            <div class="nota__estrelas">
+              <input type="radio" id="nota5" name="nota" value="5" required><label for="nota5" title="5 estrelas"><span class="sr-only">5 estrelas</span></label>
+              <input type="radio" id="nota4" name="nota" value="4"><label for="nota4" title="4 estrelas"><span class="sr-only">4 estrelas</span></label>
+              <input type="radio" id="nota3" name="nota" value="3"><label for="nota3" title="3 estrelas"><span class="sr-only">3 estrelas</span></label>
+              <input type="radio" id="nota2" name="nota" value="2"><label for="nota2" title="2 estrelas"><span class="sr-only">2 estrelas</span></label>
+              <input type="radio" id="nota1" name="nota" value="1"><label for="nota1" title="1 estrela"><span class="sr-only">1 estrela</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="campo">
+          <label for="av-texto">Seu comentário</label>
+          <textarea id="av-texto" name="texto" rows="3" maxlength="400" required></textarea>
+        </div>
+
+        <div class="comentar__acoes">
+          <button class="comentar__enviar" type="submit">Enviar avaliação</button>
+          <p class="comentar__aviso" id="aviso-avaliacao" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ (a logo é parada; só os ícones de redes sociais têm link) ============ -->
+  <footer class="rodape">
+    <div class="rodape__topo">
+      <div class="rodape__logo">
+        <img class="logo__img" src="../img/logo.svg" alt="Alquimia Culinária">
+      </div>
+
+      <nav class="rodape__redes" aria-label="Redes sociais">
+        <!-- Troque o número do WhatsApp e o perfil do Instagram pelos da empresa -->
+        <a href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="Fale conosco no WhatsApp">
+          <img src="../img/whatsapp.svg" alt="WhatsApp">
+        </a>
+        <a href="https://www.instagram.com/alquimiaculinaria" target="_blank" rel="noopener" aria-label="Siga no Instagram">
+          <img src="../img/instagram.svg" alt="Instagram">
+        </a>
+      </nav>
+    </div>
+
+    <p class="rodape__copy">©2026 Alquimia Culinária - A arte de transformar temperos em sabor</p>
+  </footer>
+
+</body>
+</html>

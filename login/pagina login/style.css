@@ -1,0 +1,372 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+/* na pagina de produtos, mexi nos cards deixando mais interativo ao passar o mouse em cima */
+
+/* -------------CABECALHO--------------- */
+
+.login_cabecalho {
+  width: 100%;
+  background-color: #f8f1e3;
+  padding: 16px 30px;
+}
+
+.cabecalho-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* Seta + Logo juntas */
+.logo-completa {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.logo-completa:hover {
+  opacity: 0.8;
+}
+
+
+.seta-voltar {
+  width: 22px;
+  height: 22px;
+}
+
+
+.logo-cabecalho {
+  height: 60px;
+  width: auto;
+}
+
+/* -------------AREA DE LOGIN--------------- */
+
+.banner_login {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner_container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.banner_container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* -----------------------Card de Login----------------------- */
+.login {
+  position: relative;
+  z-index: 2;
+  width: 90%;
+  max-width: 550px;
+  height: 400px ;
+  padding: 40px 36px;
+
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(12px);
+  /* -webkit-backdrop-filter: blur(12px); */
+
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+
+  text-align: center;
+  color: #ffffff;
+}
+
+.login h1 {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 36px;
+  text-transform: uppercase;
+}
+
+.campo {
+  margin-bottom: 28px;
+  text-align: left;
+}
+/* alterei tamanho da fonte */
+.campo label {
+  display: block;
+  font-size: 1.9rem;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.campo input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.6);
+  padding: 8px 0;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.campo input:focus {
+  border-bottom-color: #fff;
+}
+
+.botao {
+  margin-top: 10px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none; 
+  /* alterei a barra que estava no entrar; tamanho das palavras login e entrar */
+  cursor: pointer;
+  padding: 8px 16px;
+
+}
+
+.botao:hover {
+  opacity: 0.8;
+}
+
+/* ---------------------FOOTER-------------- */
+
+.login_footer {
+  width: 100%;
+  background-color: #3d2b1f;
+  color: #f5f0e6;
+  padding: 25px 40px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+
+.logo-footer {
+  height: 60px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+
+.frase-footer {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  font-size: 0.92rem;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.redes-sociais {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.icone-social {
+  width: 35px;
+  height: 50px;
+  transition: transform 0.25s ease;
+}
+
+.icone-social:hover {
+  transform: scale(1.12);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* RESPONSIVO - até 368px */
+
+
+@media (max-width: 768px) {
+  .login_cabecalho {
+    padding: 14px 20px;
+  }
+
+  .logo-cabecalho {
+    height: 36px;
+  }
+
+  .seta-voltar {
+    width: 20px;
+    height: 20px;
+  }
+
+  .login {
+    width: 92%;
+    max-width: 380px;
+    padding: 32px 24px;
+  }
+
+  .login h1 {
+    font-size: 1.4rem;
+    margin-bottom: 28px;
+  }
+
+  .login_footer {
+    padding: 14px 20px;
+  }
+
+  .frase-footer {
+    font-size: 0.82rem;
+    white-space: normal;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .logo-footer {
+    height: 34px;
+  }
+
+  .icone-social {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cabecalho-content {
+    gap: 12px;
+  }
+
+  .logo-cabecalho {
+    height: 32px;
+  }
+
+  .login {
+    width: 94%;
+    padding: 28px 20px;
+  }
+
+  .login h1 {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+  }
+
+  .campo label {
+    font-size: 0.85rem;
+  }
+
+  .campo input {
+    font-size: 0.95rem;
+  }
+
+  .botao {
+    font-size: 0.95rem;
+  }
+
+
+  .footer-content {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .frase-footer {
+    position: static;
+    transform: none;
+    order: 2;
+    font-size: 0.78rem;
+    line-height: 1.4;
+  }
+
+  .logo-footer {
+    order: 1;
+    height: 32px;
+  }
+
+  .redes-sociais {
+    order: 3;
+    justify-content: center;
+  }
+}
+
+/* Celulares bem pequenos (até 368px) */
+@media (max-width: 368px) {
+  .login_cabecalho {
+    padding: 12px 16px;
+  }
+
+  .logo-cabecalho {
+    height: 28px;
+  }
+
+  .seta-voltar {
+    width: 18px;
+    height: 18px;
+  }
+
+  .login {
+    width: 96%;
+    padding: 24px 16px;
+  }
+
+  .login h1 {
+    font-size: 1.2rem;
+    margin-bottom: 22px;
+  }
+
+  .campo {
+    margin-bottom: 22px;
+  }
+
+  .login_footer {
+    padding: 12px 14px;
+  }
+
+  .frase-footer {
+    font-size: 0.72rem;
+  }
+
+  .logo-footer {
+    height: 28px;
+  }
+
+  .icone-social {
+    width: 22px;
+    height: 22px;
+  }
+}

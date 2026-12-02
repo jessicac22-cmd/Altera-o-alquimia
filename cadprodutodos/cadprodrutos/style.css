@@ -1,0 +1,636 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Afacad', sans-serif;
+    background-color: #e8e0d0;
+}
+
+/* ==================== CABEÇALHO ==================== */
+.cad_cabecalho {
+    width: 100%;
+    background-color: #f8f1e3;
+    padding: 16px 30px;
+    position: relative;
+    z-index: 20;
+}
+
+.cabecalho-cad {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+.logo-completa {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.logo-completa:hover {
+    opacity: 0.8;
+}
+
+.seta-voltar {
+    width: 22px;
+    height: 22px;
+}
+
+.logo-cabecalho {
+    height: 60px;
+    width: auto;
+}
+
+/* ==================== BANNER / FUNDO ==================== */
+.cad_banner {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 50px 15px 70px;
+    position: relative;
+
+    background-image: url('../img/Banner alquimia.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.cad_container {
+    display: none;
+}
+
+/* ==================== FORMULÁRIO ==================== */
+.cad_produtos {
+    width: 100%;
+    max-width: 720px;
+    margin-bottom: 35px;
+    padding: 40px 50px;
+
+    /* Fundo estilo da foto */
+    background-color: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+
+    position: relative;
+    z-index: 10;
+}
+
+.cad_produtos h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #3d3d3d;
+}
+
+
+.linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 28px;
+}
+
+.campo {
+    margin-bottom: 8px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 15px;
+    color: #555;
+}
+
+
+.campo input[type="text"],
+.campo input[type="number"],
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 8px 2px 10px;
+    border: none;
+    border-bottom: 1.5px solid #faf8f6;
+    border-radius: 0;
+    background-color: transparent;
+    font-size: 15px;
+    color: #444;
+    font-family: 'Afacad', sans-serif;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.campo input[type="text"]:focus,
+.campo input[type="number"]:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-bottom-color: #4a7c59;
+}
+
+.campo textarea {
+    resize: vertical;
+    min-height: 70px;
+    padding-top: 6px;
+}
+
+/* Placeholder  */
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #6b5e4f;
+    font-size: 14px;
+    opacity: 1;
+}
+
+/* Area de upload */
+.upload-area {
+    position: relative;
+    height: 140px;
+    border: 1.5px solid #ffffff;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+    border-color: #4a7c59;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.upload-area input[type="file"] {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.upload-icon {
+    text-align: center;
+    color: #9a9080;
+    pointer-events: none;
+}
+
+.upload-icon span {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 6px;
+    opacity: 0.7;
+}
+
+.upload-icon p {
+    margin: 0;
+    font-size: 13px;
+    color: #8a8070;
+}
+
+/* Botão */
+.botao {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.botao button {
+    background-color: #4a7c59;
+    color: #fff;
+    border: none;
+    padding: 13px 48px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    font-family: 'Afacad', sans-serif;
+}
+
+.botao button:hover {
+    background-color: #3d684a;
+    transform: translateY(-1px);
+}
+
+/* ==================== LISTA DE PRODUTOS ==================== */
+.lista_produtos {
+    width: 100%;
+    max-width: 720px;
+    padding: 32px 40px;
+
+    background-color: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+
+    position: relative;
+    z-index: 10;
+}
+
+.lista_produtos h2 {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #3d3d3d;
+}
+
+.lista_produtos table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.lista_produtos th {
+    text-align: left;
+    padding: 12px 12px;
+    border-bottom: 1.5px solid #ffffff;
+    color: #666;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.lista_produtos td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #e0d9cc;
+    color: #444;
+    vertical-align: middle;
+}
+
+.lista_produtos tr:last-child td {
+    border-bottom: none;
+}
+
+.btn-excluir {
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    opacity: 0.65;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-excluir:hover {
+    opacity: 1;
+    transform: scale(1.15);
+}
+
+.icone-lixeira {
+    width: 30px;
+    height: 40px;
+    transition: filter 0.2s ease;
+}
+
+.btn-excluir:hover .icone-lixeira {
+    filter: invert(27%) sepia(95%) saturate(2000%) hue-rotate(340deg) brightness(0.9);
+}
+
+
+/* ---------------------FOOTER-------------- */
+
+.login_footer {
+    width: 100%;
+    background-color: #3d2b1f;
+    color: #f5f0e6;
+    padding: 25px 40px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+
+.logo-footer {
+    height: 60px;
+    width: auto;
+    flex-shrink: 0;
+}
+
+
+.frase-footer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    font-size: 0.92rem;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.icone-social {
+    width: 35px;
+    height: 50px;
+    transition: transform 0.25s ease;
+}
+
+.icone-social:hover {
+    transform: scale(1.12);
+}
+
+
+
+/* ===== RESPONSIVIDADE  ===== */
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-width: 0;
+}
+
+.cad_cabecalho,
+.login_footer {
+    width: 100%;
+    padding-left: clamp(12px, 4vw, 40px);
+    padding-right: clamp(12px, 4vw, 40px);
+}
+
+.cabecalho-cad,
+.footer-content {
+    width: 100%;
+    min-width: 0;
+}
+
+.cad_banner {
+    width: 100%;
+    padding-left: clamp(10px, 4vw, 30px);
+    padding-right: clamp(10px, 4vw, 30px);
+    background-attachment: scroll;
+}
+
+.cad_produtos,
+.lista_produtos {
+    width: 100%;
+    min-width: 0;
+    max-width: 720px;
+    padding: clamp(16px, 5vw, 40px);
+}
+
+.cad_produtos h1 {
+    font-size: clamp(19px, 5vw, 26px);
+    letter-spacing: clamp(0.5px, 0.5vw, 2px);
+    overflow-wrap: anywhere;
+}
+
+.lista_produtos h2 {
+    font-size: clamp(16px, 4.5vw, 20px);
+    letter-spacing: clamp(0.5px, 0.4vw, 1.5px);
+}
+
+.linha {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(12px, 4vw, 40px);
+}
+
+.campo {
+    min-width: 0;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    font-size: clamp(13px, 3.8vw, 15px);
+}
+
+.upload-area {
+    width: 100%;
+    max-width: 100%;
+}
+
+.botao button {
+    max-width: 100%;
+    padding: 12px clamp(20px, 8vw, 48px);
+}
+
+.lista_produtos table {
+    width: 100%;
+    table-layout: auto;
+    font-size: clamp(11px, 3.5vw, 14px);
+}
+
+.lista_produtos th,
+.lista_produtos td {
+    padding: clamp(6px, 2vw, 16px) clamp(4px, 1.5vw, 12px);
+    overflow-wrap: anywhere;
+}
+
+.logo-cabecalho {
+    height: clamp(38px, 8vw, 60px);
+    max-width: 100%;
+}
+
+.logo-footer {
+    height: clamp(38px, 8vw, 60px);
+    max-width: 100%;
+}
+
+.frase-footer {
+    font-size: clamp(11px, 2.8vw, 14px);
+    white-space: normal;
+}
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: clip;
+}
+
+.cad_banner {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    background-attachment: scroll;
+}
+
+.cad_cabecalho,
+.cabecalho-cad,
+.login_footer,
+.footer-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+.cad_banner,
+.cad_cabecalho,
+.login_footer {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.cad_produtos,
+.lista_produtos {
+    width: 100%;
+    max-width: 720px;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.linha {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 0;
+}
+
+.campo,
+.campo input,
+.campo select,
+.campo textarea {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.lista_produtos {
+    overflow: hidden;
+}
+
+.lista_produtos table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+.lista_produtos th,
+.lista_produtos td {
+    min-width: 0;
+    padding: 8px 4px;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.lista_produtos img,
+.lista_produtos svg {
+    max-width: 100%;
+}
+
+.logo-completa,
+.logo-cabecalho,
+.logo-footer,
+.frase-footer,
+.redes-sociais {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.frase-footer {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.icone-social {
+    max-width: 100%;
+    flex-shrink: 1;
+}
+
+
+@media (max-width: 768px) {
+    .linha {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .cad_produtos,
+    .lista_produtos {
+        padding: 18px 12px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .frase-footer {
+        position: static;
+        transform: none;
+        text-align: center;
+    }
+}
+
+/* Até 368px */
+@media (max-width: 368px) {
+    .cad_banner {
+        padding: 20px 8px 30px;
+    }
+
+    .cad_cabecalho,
+    .login_footer {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .cad_produtos,
+    .lista_produtos {
+        padding: 14px 10px;
+        border-radius: 12px;
+    }
+
+    .cad_produtos h1 {
+        font-size: 19px;
+        letter-spacing: 0.5px;
+        overflow-wrap: anywhere;
+    }
+
+    .lista_produtos h2 {
+        font-size: 16px;
+        letter-spacing: 0.5px;
+    }
+
+    .lista_produtos th,
+    .lista_produtos td {
+        padding: 7px 3px;
+        font-size: 11px;
+    }
+
+    .botao button {
+        width: 100%;
+        padding: 12px 8px;
+    }
+}
